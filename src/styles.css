@@ -1512,6 +1512,10 @@ img {
   }
 }
 
+.mobile-swipe-hint {
+  display: none;
+}
+
 .work-grid {
   display: grid;
   gap: 22px;
@@ -2848,12 +2852,17 @@ img {
     letter-spacing: 0.8px;
   }
 
-  /* Work header mobile stack */
+  /* Work section mobile polish */
+  .work-section {
+    padding-top: 72px;
+    padding-bottom: 78px;
+  }
+
   .work-header {
     flex-direction: column;
     align-items: flex-start;
-    padding: 34px 0 32px;
-    gap: 12px;
+    padding: 28px 0 24px;
+    gap: 10px;
   }
 
   .work-header h2 {
@@ -2864,34 +2873,105 @@ img {
     font-size: 12.5px;
   }
 
-  .work-grid-vertical,
-  .work-grid-wide {
-    grid-template-columns: 1fr;
-    gap: 18px;
+  .work-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 18px;
+    padding-bottom: 0;
+    overflow: visible;
   }
 
-  .work-subsections {
-    gap: 42px;
+  .work-tab-btn {
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  .work-tab-ratio {
+    font-size: 9px;
+  }
+
+  .mobile-swipe-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+    font-family: var(--mono);
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    color: var(--olive);
+  }
+
+  .work-grid-vertical {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 14px;
+    padding-bottom: 8px;
+    margin-right: -18px;
+    padding-right: 18px;
+  }
+
+  .work-grid-vertical::-webkit-scrollbar {
+    display: none;
+  }
+
+  .work-grid-vertical .project-card {
+    flex: 0 0 64vw;
+    max-width: 245px;
+    scroll-snap-align: start;
+  }
+
+  .work-grid-wide {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .project-card {
-    padding: 10px;
+    padding: 8px;
+    border-radius: 14px;
   }
 
-  .project-meta-main h3 {
-    font-size: 21px;
+  .project-image-box {
+    border-radius: 10px;
   }
 
-  .project-note {
-    font-size: 11px;
+  .play-button {
+    width: 44px;
+    height: 44px;
+    opacity: 0.92;
   }
 
-  .work-footer-note {
+  .project-card.aspect-9-16 .project-meta-minimal {
     flex-direction: column;
     align-items: flex-start;
-    gap: 8px;
-    margin-top: 55px;
-    font-size: 9.5px;
+    gap: 3px;
+    padding: 10px 4px 4px;
+  }
+
+  .project-card.aspect-9-16 .project-meta-minimal h3 {
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .project-card.aspect-9-16 .project-detail-inline {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+  }
+
+  .project-card.aspect-16-9 .project-meta-minimal {
+    padding: 11px 4px 4px;
+  }
+
+  .project-card.aspect-16-9 .project-meta-minimal h3 {
+    font-size: 17px;
   }
 
   /* Contact section mobile styling */

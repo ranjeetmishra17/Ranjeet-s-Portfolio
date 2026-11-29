@@ -111,7 +111,6 @@ const workSections = [
         year: '2026',
         aspect: '9:16',
         image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=85',
-        description: 'Fast-paced talking head edit with clean J-cuts, dynamic framing, and subtle motion accents.',
         tools: 'After Effects · Premiere Pro',
         duration: '00:45',
         vimeoUrl: 'https://vimeo.com/1243506866?fl=ip&fe=ec'
@@ -123,7 +122,6 @@ const workSections = [
         year: '2026',
         aspect: '9:16',
         image: 'https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=85',
-        description: 'Tightly edited vertical commentary with clean typography and rhythmic transitions.',
         tools: 'Premiere Pro · After Effects',
         duration: '00:50',
         vimeoUrl: 'https://vimeo.com/1243506894?fl=ip&fe=ec'
@@ -135,7 +133,6 @@ const workSections = [
         year: '2026',
         aspect: '9:16',
         image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=85',
-        description: 'Creator-led vertical edit balanced with sound design and kinetic callouts.',
         tools: 'Premiere Pro · DaVinci Resolve',
         duration: '00:46',
         vimeoUrl: 'https://vimeo.com/1243506929?fl=ip&fe=ec'
@@ -147,7 +144,6 @@ const workSections = [
         year: '2026',
         aspect: '9:16',
         image: 'https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=85',
-        description: 'Punchy short-form monologue edit crafted for high completion rates.',
         tools: 'Premiere Pro · Izotope RX',
         duration: '00:44',
         vimeoUrl: 'https://vimeo.com/1243506770?fl=ip&fe=ec'
@@ -157,16 +153,15 @@ const workSections = [
   {
     id: 'podcast-teaser',
     title: 'Podcast Teaser',
-    aspect: '9:16',
+    aspect: '16:9',
     items: [
       {
         number: '05',
         category: 'PODCAST TEASER',
         title: 'Podcast Teaser 01',
         year: '2026',
-        aspect: '9:16',
-        image: 'https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=85',
-        description: 'High-retention podcast teaser cut with sharp conversational pacing and clean subtitle rhythm.',
+        aspect: '16:9',
+        image: 'https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1400&q=85',
         tools: 'Premiere Pro · DaVinci Resolve',
         duration: '00:55',
         vimeoUrl: 'https://vimeo.com/1243506704?fl=ip&fe=ec'
@@ -176,9 +171,8 @@ const workSections = [
         category: 'PODCAST TEASER',
         title: 'Podcast Teaser 02',
         year: '2026',
-        aspect: '9:16',
-        image: 'https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=85',
-        description: 'Hook-driven vertical podcast clip engineered for immediate viewer retention.',
+        aspect: '16:9',
+        image: 'https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1400&q=85',
         tools: 'Premiere Pro · Izotope RX',
         duration: '00:48',
         vimeoUrl: 'https://vimeo.com/1250846191?fl=ip&fe=ec'
@@ -197,7 +191,6 @@ const workSections = [
         year: '2026',
         aspect: '16:9',
         image: 'https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1400&q=85',
-        description: 'Mood-led cinematic brand narrative crafted with 24fps cadence and tactile sound design.',
         tools: 'DaVinci Resolve Studio · Pro Tools',
         duration: '01:30',
         vimeoUrl: 'https://vimeo.com/1243506702?fl=ip&fe=ec'
@@ -209,7 +202,6 @@ const workSections = [
         year: '2026',
         aspect: '16:9',
         image: 'https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1400&q=85',
-        description: 'Commercial brand piece balancing editorial restraint with rhythmic visual storytelling.',
         tools: 'Premiere Pro · DaVinci Resolve',
         duration: '01:15',
         vimeoUrl: 'https://vimeo.com/1243506703?fl=ip&fe=ec'
@@ -228,7 +220,6 @@ const workSections = [
         year: '2026',
         aspect: '16:9',
         image: 'https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1400&q=85',
-        description: 'AI-assisted visual storytelling blending generative sequences with editorial pacing and grade.',
         tools: 'Premiere Pro · After Effects · DaVinci Resolve',
         duration: '01:10',
         vimeoUrl: 'https://vimeo.com/1250846310?share=copy&fl=sv&fe=ci'
@@ -391,7 +382,6 @@ function CinemaModal({ project, onClose }) {
   const title = project?.title || '2026 Director Showreel'
   const category = project?.category || 'REEL / HIGHLIGHTS'
   const image = project?.image || 'https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1800&q=90'
-  const description = project?.description || 'A curated 75-second high-density edit showcasing commercial brand films, creator documentary formats, and retention-engineered visual storytelling.'
   const tools = project?.tools || 'DaVinci Resolve Studio · Premiere Pro · After Effects · Dehancer Pro'
   const vimeoUrl = project?.vimeoUrl || SHOWREEL_VIMEO_URL
   const embedUrl = getVimeoEmbedUrl(vimeoUrl)
@@ -448,35 +438,6 @@ function CinemaModal({ project, onClose }) {
               onLoad={() => setIframeLoaded(true)}
             />
           )}
-        </div>
-
-        <div className="modal-body">
-          <div className="modal-desc">
-            <p>{description}</p>
-            <div style={{ marginTop: 20 }}>
-              <a
-                className="contact-button-primary"
-                href={`mailto:hello@ranjeetmishra.works?subject=${encodeURIComponent(`Project Inquiry: ${title}`)}`}
-              >
-                Discuss a similar project <ArrowUpRight size={14} />
-              </a>
-            </div>
-          </div>
-
-          <div className="modal-specs">
-            <div>
-              <strong>PRIMARY PIPELINE</strong>
-              <div>{tools}</div>
-            </div>
-            <div>
-              <strong>COLOR & AUDIO CADENCE</strong>
-              <div>Kodak 2383 Print LUT · 48kHz Stereo Master</div>
-            </div>
-            <div>
-              <strong>EDITORIAL ROLE</strong>
-              <div>Lead Editor · Sound Architecture · Color Grading</div>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -1215,19 +1176,26 @@ function App() {
             const currentSection =
               workSections.find((section) => section.id === activeWorkTab) || workSections[0]
             return (
-              <div
-                key={currentSection.id}
-                role="tabpanel"
-                className={`work-grid work-grid-panel ${currentSection.aspect === '9:16' ? 'work-grid-vertical' : 'work-grid-wide'
+              <div key={currentSection.id} role="tabpanel">
+                {currentSection.aspect === '9:16' && currentSection.items.length > 1 && (
+                  <div className="mobile-swipe-hint" aria-hidden="true">
+                    <span>SWIPE REELS</span>
+                    <ArrowRight size={12} />
+                  </div>
+                )}
+                <div
+                  className={`work-grid work-grid-panel ${
+                    currentSection.aspect === '9:16' ? 'work-grid-vertical' : 'work-grid-wide'
                   }`}
-              >
-                {currentSection.items.map((project) => (
-                  <ProjectCard
-                    key={project.number}
-                    project={project}
-                    onSelect={(film) => setModalItem(film)}
-                  />
-                ))}
+                >
+                  {currentSection.items.map((project) => (
+                    <ProjectCard
+                      key={project.number}
+                      project={project}
+                      onSelect={(film) => setModalItem(film)}
+                    />
+                  ))}
+                </div>
               </div>
             )
           })()}

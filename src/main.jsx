@@ -1276,7 +1276,7 @@ function App() {
               </div>
               <div>
                 <span className="contact-meta-label">DIRECT EMAIL</span>
-                <a href="mailto:hello@ranjeetmishra.works">hello@ranjeetmishra.works</a>
+                <a href="mailto:hello@ranjeetmishra.works">ranjeetmishra.works@gmail.com</a>
               </div>
               <div>
                 <span className="contact-meta-label">INSTAGRAM</span>
@@ -1287,7 +1287,7 @@ function App() {
               <div>
                 <span className="contact-meta-label">LINKEDIN</span>
                 <a href="https://www.linkedin.com/in/ranjeetmishra1720" target="_blank" rel="noreferrer">
-                  /in/ranjeetmishra1720
+                  ranjeetmishra1720
                 </a>
               </div>
             </div>

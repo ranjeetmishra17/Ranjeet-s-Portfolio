@@ -12,3 +12,4 @@ dist/
 
 # Vercel
 .vercel
+.env*

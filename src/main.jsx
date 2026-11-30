@@ -8,6 +8,7 @@ import {
   Menu,
   X,
   Instagram,
+  Linkedin,
   Mail,
   Check,
   Copy,
@@ -1184,9 +1185,8 @@ function App() {
                   </div>
                 )}
                 <div
-                  className={`work-grid work-grid-panel ${
-                    currentSection.aspect === '9:16' ? 'work-grid-vertical' : 'work-grid-wide'
-                  }`}
+                  className={`work-grid work-grid-panel ${currentSection.aspect === '9:16' ? 'work-grid-vertical' : 'work-grid-wide'
+                    }`}
                 >
                   {currentSection.items.map((project) => (
                     <ProjectCard
@@ -1238,10 +1238,35 @@ function App() {
                 ) : (
                   <>
                     <Copy size={13} />
-                    <span>hello@ranjeetmishra.works</span>
+                    <span>ranjeetmishra.works@gmail.com</span>
                   </>
                 )}
               </button>
+
+              <div className="contact-social-links">
+                <a
+                  className="contact-social-pill"
+                  href="https://www.instagram.com/rannjeeeet?hvrq=MTQ3N3l4em0yMXJmZA=="
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Instagram"
+                >
+                  <Instagram size={13} />
+                  <span>Instagram</span>
+                  <ArrowUpRight size={12} />
+                </a>
+                <a
+                  className="contact-social-pill"
+                  href="https://www.linkedin.com/in/ranjeetmishra1720"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="LinkedIn"
+                >
+                  <Linkedin size={13} />
+                  <span>LinkedIn</span>
+                  <ArrowUpRight size={12} />
+                </a>
+              </div>
             </div>
 
             <div className="contact-meta-footer">
@@ -1255,8 +1280,14 @@ function App() {
               </div>
               <div>
                 <span className="contact-meta-label">INSTAGRAM</span>
-                <a href="https://instagram.com/ranberrycuts" target="_blank" rel="noreferrer">
-                  @ranberrycuts
+                <a href="https://www.instagram.com/rannjeeeet?hvrq=MTQ3N3l4em0yMXJmZA==" target="_blank" rel="noreferrer">
+                  @rannjeeeet
+                </a>
+              </div>
+              <div>
+                <span className="contact-meta-label">LINKEDIN</span>
+                <a href="https://www.linkedin.com/in/ranjeetmishra1720" target="_blank" rel="noreferrer">
+                  /in/ranjeetmishra1720
                 </a>
               </div>
             </div>

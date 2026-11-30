@@ -1879,9 +1879,38 @@ img {
   color: var(--white);
 }
 
+.contact-social-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.contact-social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 9999px;
+  border: 1px solid rgba(241, 240, 233, 0.18);
+  background: rgba(25, 26, 22, 0.4);
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--muted-light);
+  text-decoration: none;
+  transition: all 0.25s var(--ease-editorial);
+}
+
+.contact-social-pill:hover {
+  border-color: var(--olive);
+  background: rgba(129, 139, 91, 0.12);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
 .contact-meta-footer {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 24px;
   border-top: 1px solid var(--line-subtle);
   padding-top: 32px;
